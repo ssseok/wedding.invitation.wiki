@@ -9,7 +9,7 @@ React 기반으로 만든 모바일 청첩장입니다.
 ***
 
 ### 02. 기능
-> [스플래시 화면]()
+> [스플래시 화면](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C-%ED%99%94%EB%A9%B4)
 >
 > [스크롤 애니메이션 & 결혼 축하 문구]()
 >
