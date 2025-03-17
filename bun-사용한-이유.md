@@ -7,5 +7,25 @@
 
 ***
 
+### bun 사용방법
+```
+curl -fsSL https://bun.sh/install | bash
+```
+- Linux & MacOS 전용
+
+```
+powershell -c "irm bun.sh/install.ps1 | iex"
+```
+- Windows 전용
+
+```
+npm install -g bun
+```
+- bun을 글로벌로 설치해줍니다.
+
+***
+
 ### 참고
+https://bun.sh/
+
 https://medium.com/@ankitacode11/the-evolution-of-package-managers-npm-yarn-pnpm-and-bun-cf16906ef37e
