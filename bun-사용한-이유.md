@@ -4,3 +4,6 @@
 - bun 공식 홈페이지에서 확인할 수 있듯이 속도면에서 다른 package manager에 비해 빠른 속도이기에 선택하게되었습니다.
 - JavaScript & TypeScript를 위한 새로운 런타임을 기반으로 하고 있고 지원을 하기 때문에 제 프로젝트에 적합하다고 생각했습니다.
 - npm 과 bun 호환이 되기 때문에 선택하였습니다.
+
+### 참고
+https://medium.com/@ankitacode11/the-evolution-of-package-managers-npm-yarn-pnpm-and-bun-cf16906ef37e
