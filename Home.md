@@ -8,7 +8,29 @@ React 기반으로 만든 모바일 청첩장입니다.
 
 ***
 
-### 02. 기능
+### 02. Local에서 사용방법
+<img width="1440" alt="스크린샷 2025-03-17 17 48 13" src="https://github.com/user-attachments/assets/d8f43792-8d0a-415a-bb5c-417cad893d65" />
+
+- Clone 부분에서 HTTPS, SSH, GitHub CLI 방법 중 하나를 골라서 복사해 줍니다. (SSH 방법으로 알려드리겠습니다.)
+<img width="488" alt="스크린샷 2025-03-17 17 51 39" src="https://github.com/user-attachments/assets/d1b5f9c1-d0f1-491a-863f-123b32006971" />
+
+- 만들고 싶은 곳에다가 `git clone git@github.com:ssseok/wedding.invitation.git`을 clone 해줍니다.
+- git clone 전에 일단 git 설치되어 있어야 명령어가 가능하기 때문에 https://git-scm.com/downloads 참고하시길 바랍니다.
+- 만들고 싶은 곳에 wedding.invitation라는 폴더가 만들어집니다. `cd wedding.invitation`으로 들어가 줍니다.
+
+```
+bun install
+```
+- bun 패키지를 설치해 줍니다.
+
+```
+bun run dev
+```
+- Local에서 실행하는 명령어입니다. (기본적으로 http://localhost:5173/ 으로 실행이 됩니다.)
+
+***
+
+### 03. 기능
 > [스플래시 화면](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C-%ED%99%94%EB%A9%B4)
 >
 > [스크롤 애니메이션 & 결혼 축하 문구]()
