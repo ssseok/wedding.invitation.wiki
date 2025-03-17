@@ -6,6 +6,43 @@
 
 ***
 
+### TailwindCSS 사용방법
+```
+bun add tailwindcss @tailwindcss/vite
+```
+- 루트 `src/index.css` & `src/main.css` 에 `@import "tailwindcss";` import 해줍니다.
+```typescript
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react-swc';
+import path from 'path';
+import tailwindcss from '@tailwindcss/vite';
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  resolve: {
+  },
+});
+```
+- vite로 만든 프로젝트이기에 `vite.config.ts` plugins에 `tailwindcss()` 넣어주면 세팅 끝.
+
+***
+
+### Shadcn UI 사용방법
+```
+bunx --bun shadcn@canary init
+```
+
+### Shadcn UI Themes을 사용한 경우
+<img width="1440" alt="스크린샷 2025-03-17 17 37 19" src="https://github.com/user-attachments/assets/d2afb634-cb35-4ec1-923c-1cc4f80022ca" />
+<img width="1440" alt="스크린샷 2025-03-17 17 37 31" src="https://github.com/user-attachments/assets/40bc0631-23d5-4d1e-acfa-a0b0d0f85cc6" />
+
+- 커스텀마이징을 해서 코드를 복사하여 `src/index.css` & `src/main.css` 루트 css에 넣어줍니다.
+
+
+
+***
+
 ### 참고
 https://tailwindcss.com/
 
