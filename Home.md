@@ -27,7 +27,7 @@ React 기반으로 만든 모바일 청첩장입니다.
 >
 > [공유하기]()
 >
-> [배경음악(useVideoCheck(배너 비디오가 있는지 체크해주는 hook))]()
+> [배경음악(useVideoCheck(배너 비디오가 있는지 체크해 주는 hook))]()
 
 ***
 
@@ -35,15 +35,15 @@ React 기반으로 만든 모바일 청첩장입니다.
 ```typescript
 export const SPLASH_TEXT = [`○○, ○○ 결혼합니다.`];
 
-// 비디오 정보 (첫 화면 비디오가 있으면 배너 이미지 보다는 비디오가 우선적으로 보여짐)
+// 비디오 정보 (첫 화면 비디오가 있으면 배너 이미지보다는 비디오가 우선적으로 보여짐)
 export const VIDEO_URL = '';
 export const POSTER_URL = '';
 
-// 배너 이미지 (맨위 처음에 보여지는 사진)
+// 배너 이미지 (맨 위 처음에 보여지는 사진)
 export const BANNERIMAGE =
   'https://imagedelivery.net/9PYUDgg_yiUa2u-j77sFBg/d5b8c0a2-13c7-4e81-70ee-20f263346200/tog';
 
-// 결혼 초대장 문구 다음으로 보여질 이미지
+// 결혼 초대장 문구 다음으로 보일 이미지
 export const WEDDING_INVITATION_IMAGE =
   'https://imagedelivery.net/9PYUDgg_yiUa2u-j77sFBg/b64b73bf-f02c-42a7-55f9-1dcf79afa700/public';
 
