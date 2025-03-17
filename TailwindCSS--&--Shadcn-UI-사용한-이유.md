@@ -6,7 +6,7 @@
 
 ***
 
-### TailwindCSS 사용방법
+### TailwindCSS 사용방법(14버전 기준입니다.)
 ```
 bun add tailwindcss @tailwindcss/vite
 ```
