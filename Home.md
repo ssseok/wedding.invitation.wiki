@@ -57,15 +57,15 @@ bun run dev
 ```typescript
 export const SPLASH_TEXT = [`○○, ○○ 결혼합니다.`];
 
-// 비디오 정보 (첫 화면 비디오가 있으면 배너 이미지보다는 비디오가 우선적으로 보여짐)
+// 비디오 정보 (첫 화면 비디오가 있으면 배너 이미지 보다는 비디오가 우선적으로 보여짐)
 export const VIDEO_URL = '';
 export const POSTER_URL = '';
 
-// 배너 이미지 (맨 위 처음에 보여지는 사진)
+// 배너 이미지 (맨위 처음에 보여지는 사진)
 export const BANNERIMAGE =
   'https://imagedelivery.net/9PYUDgg_yiUa2u-j77sFBg/d5b8c0a2-13c7-4e81-70ee-20f263346200/tog';
 
-// 결혼 초대장 문구 다음으로 보일 이미지
+// 결혼 초대장 문구 다음으로 보여질 이미지
 export const WEDDING_INVITATION_IMAGE =
   'https://imagedelivery.net/9PYUDgg_yiUa2u-j77sFBg/b64b73bf-f02c-42a7-55f9-1dcf79afa700/public';
 
@@ -81,6 +81,8 @@ export const WEDDING_LOCATION_BUS = [
   '○○○○ 하차: ○○○, ○○○, ○○○',
 ];
 export const WEDDING_PARKING = '○○○대 동시 주차 가능 (무료)';
+export const WEDDING_MAP_LOT = 37.5739539541608; // 경도
+export const WEDDING_MAP_LAT = 127.085105452975; // 위도
 
 // 신랑 & 신부 정보
 export const GROOM_NAME = '○○○';
@@ -142,12 +144,6 @@ export const GALLERY_IMAGES = [
   'https://imagedelivery.net/9PYUDgg_yiUa2u-j77sFBg/a1bc1868-f673-4ca0-7798-48a091ce1e00/public',
   'https://imagedelivery.net/9PYUDgg_yiUa2u-j77sFBg/58bd90d8-408c-4a53-14ec-51321ac66500/public',
 ];
-
-// 방명록 , 공유하기, 지도 API 키
-export const NAVER_MAP_CLIENT_ID = '';
-export const SUPABASE_URL = '';
-export const SUPABASE_API_KEY = '';
-export const KAKAO_API_KEY = '';
 
 ```
 
