@@ -53,7 +53,10 @@ bun run dev
 
 ***
 
-### 03. Customizing 하는 방법
+### 04. Customizing 하는 방법
+
+먼저 지도(MAP)이나 방명록(축하 메시지)를 사용하기 위해서는 API KEY를 입력하여야합니다. [API KEY 설정하는 방법]()
+
 ```typescript
 export const SPLASH_TEXT = [`○○, ○○ 결혼합니다.`];
 
@@ -149,7 +152,7 @@ export const GALLERY_IMAGES = [
 
 ***
 
-### 04. Vercel로 배포하기
+### 05. Vercel로 배포하기
 Vercel로 만드신다면 아래 링크를 확인해주세요.
 
 [Vercel 배포하기]()
