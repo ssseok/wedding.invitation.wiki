@@ -158,5 +158,5 @@ export const GALLERY_IMAGES = [
 ### 05. Vercel로 배포하기
 Vercel로 만드신다면 아래 링크를 확인해주세요.
 
-[Vercel 배포하기]()
+[Vercel 배포하기](https://github.com/ssseok/wedding.invitation/wiki/Vercel%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 
