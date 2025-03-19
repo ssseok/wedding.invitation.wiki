@@ -36,29 +36,29 @@ bun run dev
 ### 03. 기능
 > [스플래시 화면](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C-%ED%99%94%EB%A9%B4)
 >
-> [스크롤 애니메이션 & 결혼 축하 문구]()
+> [스크롤 애니메이션 & 결혼 축하 문구](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-&-%EA%B2%B0%ED%98%BC-%EC%B6%95%ED%95%98-%EB%AC%B8%EA%B5%AC)
 >
-> [연락처]()
+> [연락처](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%97%B0%EB%9D%BD%EC%B2%98-%ED%99%94%EB%A9%B4)
 >
-> [캘린더]()
+> [캘린더](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%BA%98%EB%A6%B0%EB%8D%94)
 >
-> [갤러리]()
+> [갤러리](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EA%B0%A4%EB%9F%AC%EB%A6%AC)
 >
-> [지도를 활용한 위치]()
+> [지도를 활용한 위치](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%A7%80%EB%8F%84%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9C%84%EC%B9%98)
 >
-> [계좌번호]()
+> [계좌번호](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EA%B3%84%EC%A2%8C%EB%B2%88%ED%98%B8)
 >
-> [축하 메시지(방명록)]()
+> [축하 메시지(방명록)](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%B6%95%ED%95%98-%EB%A9%94%EC%8B%9C%EC%A7%80(%EB%B0%A9%EB%AA%85%EB%A1%9D))
 >
-> [공유하기]()
+> [공유하기](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EA%B3%B5%EC%9C%A0%ED%95%98%EA%B8%B0)
 >
-> [배경음악(useVideoCheck(배너 비디오가 있는지 체크해 주는 hook))]()
+> [배경음악(useVideoCheck(배너 비디오가 있는지 체크해 주는 hook))](https://github.com/ssseok/wedding.invitation/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%B0%B0%EA%B2%BD%EC%9D%8C%EC%95%85(useVideoCheck-hook))
 
 ***
 
 ### 04. Customizing 하는 방법
 
-먼저 지도(MAP)이나 방명록(축하 메시지)를 사용하기 위해서는 API KEY를 입력하여야합니다. [API KEY 설정하는 방법]()
+먼저 지도(MAP)이나 방명록(축하 메시지)를 사용하기 위해서는 API KEY를 입력하여야합니다. [API KEY 설정하는 방법](https://github.com/ssseok/wedding.invitation/wiki/API-KEY-%EC%84%A4%EC%A0%95%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 
 ```typescript
 export const SPLASH_TEXT = [`○○, ○○ 결혼합니다.`];
