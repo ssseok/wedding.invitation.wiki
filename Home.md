@@ -1,8 +1,11 @@
 # Wedding Invitation Wiki
 ### 01. 소개
-React 기반으로 만든 모바일 청첩장입니다.
+React 기반으로 만든 모바일 결혼청첩장입니다.
 
-손쉽게 커스텀할 수 있게끔 제작하였습니다.
+누구나 손쉽게 커스텀할 수 있게끔 제작하였습니다.(자세하게 적어놓았으니 Wiki를 봐주세요)
+
+문제가 있거나 코드에 버그가 있다면 아낌없이 Issues 해주시면 감사하겠습니다.
+
 
 [홈페이지 바로가기](https://weddinginvitation-mu.vercel.app/)
 
